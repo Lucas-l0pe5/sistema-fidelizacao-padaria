@@ -6,7 +6,7 @@ public class TesteConexao {
 
         String url = "jdbc:mysql://localhost:3306/Fidelidade";
         String usuario = "root";
-        String senha = "2505";
+        String senha = "SUA_SENHA_AQUI";
 
         try {
             Connection conexao = DriverManager.getConnection(url, usuario, senha);
