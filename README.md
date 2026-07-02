@@ -196,4 +196,4 @@ Estudante de Engenharia de Software — Anhanguera (CRA 9,10)
 
 ---
 
-> 💡 *Projeto desenvolvido como extensão acadêmica no curso de Engenharia de Software — Anhanguera, 2024.*
+> 💡 *Projeto desenvolvido como extensão acadêmica no curso de Engenharia de Software — Anhanguera, 2026.*
